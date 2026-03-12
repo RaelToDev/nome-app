@@ -1,5 +1,5 @@
 import './App.css'
-
+import Saudacao from './componets/Saudacao';
 const name = 'Doss';
 const logado = true;
 
@@ -14,7 +14,8 @@ function App() {
 
       <h2>Idade: {10+25}</h2>
 
-      {logado ? <p>Usuário logado</p> : <p>Faça login para acessar o conteúdo</p>}
+      <Saudacao 
+      logado={logado}/>
     </>
   )
 }
